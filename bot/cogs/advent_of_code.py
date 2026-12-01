@@ -9,8 +9,8 @@ from bot.utils.embed_handler import info, failure
 
 
 class AdventOfCode(commands.Cog):
-    TORTOISE_LEADERBOARD_ID = "4922988"
-    TORTOISE_LEADERBOARD_INVITE = "4922988-d5f6845a"
+    TORTOISE_LEADERBOARD_ID = "5847640"
+    TORTOISE_LEADERBOARD_INVITE = "5847640-efbe1b3a"
 
     def __init__(self, bot: commands.Bot):
         self.bot = bot
@@ -44,7 +44,7 @@ class AdventOfCode(commands.Cog):
                 f"Use this code to join Tortoise AoC leaderboard: "
                 f"**{self.TORTOISE_LEADERBOARD_INVITE}**\n\n"
                 "To join you can go to the AoC website: "
-                "https://adventofcode.com/2025/leaderboard/private"
+                "https://adventofcode.com/2026/leaderboard/private"
             ),
             title="Tortoise AoC",
             member=member
